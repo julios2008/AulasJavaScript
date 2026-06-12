@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <!-- Responsive Meta Tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Favicon  Tag -->
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <title>AULA 01 - INTRODUÇÃO AO JAVASCRIPT</title>
+    <meta name="description" content="Conteúdo das aulas de JS">
+    <meta name="keywords" content="sites, web, frontend">
+    <meta name="author" content="Gregorio Queiroz, gregorio@gregmaster.com.br, gregmasterbr@gmail.com">
+</head>
+
+<body>
+    <h1>EXERCÍCIOS 1 - AULA 02</h1>
+    <hr>
+    <div>
+        <p>BEM-VINDO À ITÁLIA!</p>
+        <hr>
+        <p>Buorgiorno!</p>
+        <p>Buon pomeriggio!</p>
+        <p>Buona notte!</p>
+    </div>
+    <script>
+        const tags_p = document.getElementsByTagName('p')
+        console.log(tags_p);
+        let tag_p_1 = tags_p[0]
+        console.log(tag_p_1);
+        tag_p_1.style.backgroundColor="green";
+        tag_p_1.style.color="white";
+        tag_p_1.style.textAlign="center";
+        tag_p_1.style.fontSize="25pt";
+
+        let tag_p_2 = tags_p[1]
+        console.log(tag_p_2);
+        tag_p_2.style.backgroundColor="green";
+        tag_p_2.style.color="white";
+        tag_p_2.style.textAlign="center";
+   
+        let tag_p_3 = tags_p[2]
+        console.log(tag_p_3);
+        tag_p_3.style.backgroundColor="white";
+        tag_p_3.style.color="black";
+        tag_p_3.style.textAlign="center";
+        
+        let tag_p_4 = tags_p[3]
+        console.log(tag_p_2);
+        tag_p_4.style.backgroundColor="red";
+        tag_p_4.style.color="white";
+        tag_p_4.style.textAlign="center";  
+
+        document.write('<h2>AMO A <mark>ITÁLIA!</mark></h2>')
+    </script>
+
+    
+    
+</body>
+<html>

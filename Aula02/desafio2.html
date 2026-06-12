@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <!-- Responsive Meta Tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Favicon  Tag -->
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <title>AULA 01 - INTRODUÇÃO AO JAVASCRIPT</title>
+    <meta name="description" content="Conteúdo das aulas de JS">
+    <meta name="keywords" content="sites, web, frontend">
+    <meta name="author" content="Gregorio Queiroz, gregorio@gregmaster.com.br, gregmasterbr@gmail.com">
+</head>
+<body>
+    <h1>DESAFIO 2 - AULA 02</h1>
+    <hr>
+    <div>
+        <h2>Belle sono le città d'Italia!</h2>
+        <p>La vita è bella</p>
+        <img width="100%" src="img/COLOSSEUM.webp" alt="cidade de roma">
+    </div>
+
+    <script>
+         const tags_src = document.getElementsByTagName('img')
+        console.log(tags_src);
+        let tags_src_1 = tags_src[0]
+        console.log(tags_src_1);
+        tags_src_1.src="img/ROME.jpg";
+    </script>
+
+</body>
+<html>
